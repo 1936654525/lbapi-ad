@@ -25,7 +25,6 @@ LB中转站是一个 **OpenAI 兼容 `/v1` 的 AI 破甲中转站**：主推 Dee
 - API Base：`https://www.lbapi.xyz/v1`
 - Telegram 频道：[@lao8api](https://t.me/lao8api)
 - 下游 / 工作室：[@laoba54](https://t.me/laoba54)
-- QQ 群：629196369
 
 ## 关键词
 
